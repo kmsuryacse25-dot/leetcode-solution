@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0704-binary-search) |
 ## Math
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0367-valid-perfect-square) |
@@ -131,4 +133,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2427-number-of-common-factors) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
