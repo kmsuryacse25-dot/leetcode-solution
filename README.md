@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0283-move-zeroes) |
+| [0633-sum-of-square-numbers](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 ## Hash Table
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0367-valid-perfect-square) |
+| [0633-sum-of-square-numbers](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0704-binary-search) |
 ## Math
 |  |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0633-sum-of-square-numbers](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1512-number-of-good-pairs](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1512-number-of-good-pairs) |
 | [1688-count-of-matches-in-tournament](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1688-count-of-matches-in-tournament) |
