@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0283-move-zeroes) |
 | [0633-sum-of-square-numbers](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0633-sum-of-square-numbers) |
+| [3794-reverse-string-prefix](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3794-reverse-string-prefix) |
 ## Hash Table
 |  |
 | ------- |
@@ -151,4 +152,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1108-defanging-an-ip-address](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1108-defanging-an-ip-address) |
+| [3794-reverse-string-prefix](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3794-reverse-string-prefix) |
 <!---LeetCode Topics End-->
