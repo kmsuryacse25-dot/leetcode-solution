@@ -1,25 +1,16 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        int sum=0;
-        int res =x;
-        if(x<0){
-            return false;
-        }
+      boolean r = true;
+      String s1 = String.valueOf(x);
 
-        while(x!=0){
-            int r = x%10;
-            x=x/10;
+      char[] arr = s1.toCharArray();
 
-            sum = (sum*10) +r; 
+      for(int i =0;i<arr.length/2;i++){
+        if(arr[i]!=arr[arr.length-i-1]){
+            r = false;
+            break;
         }
-
-        if(sum ==res){
-            return true;
-        }
-        else
-        {
-            return false;
-        }
-        
+      }
+      return r;  
     }
 }
