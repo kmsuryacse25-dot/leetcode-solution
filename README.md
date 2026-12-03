@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0560-subarray-sum-equals-k) |
 | [1512-number-of-good-pairs](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1512-number-of-good-pairs) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3945-digit-frequency-score](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3945-digit-frequency-score) |
 ## Prefix Sum
 |  |
@@ -154,5 +155,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1108-defanging-an-ip-address](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1108-defanging-an-ip-address) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3794-reverse-string-prefix) |
 <!---LeetCode Topics End-->
