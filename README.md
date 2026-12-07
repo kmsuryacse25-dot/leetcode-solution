@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1929-concatenation-of-array) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3895-count-digit-appearances](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3895-count-digit-appearances) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0283-move-zeroes) |
 | [0633-sum-of-square-numbers](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0633-sum-of-square-numbers) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3794-reverse-string-prefix](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3794-reverse-string-prefix) |
 ## Hash Table
 |  |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1929-concatenation-of-array) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2169-count-operations-to-obtain-zero](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3925-concatenate-array-with-reverse](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3925-concatenate-array-with-reverse) |
