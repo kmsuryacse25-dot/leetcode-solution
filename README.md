@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2169-count-operations-to-obtain-zero](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2180-count-integers-with-even-digit-sum) |
+| [3498-reverse-degree-of-a-string](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3925-concatenate-array-with-reverse](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3925-concatenate-array-with-reverse) |
 ## Matrix
 |  |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1108-defanging-an-ip-address](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/1108-defanging-an-ip-address) |
 | [2678-number-of-senior-citizens](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/2678-number-of-senior-citizens) |
+| [3498-reverse-degree-of-a-string](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/kmsuryacse25-dot/leetcode-solution/tree/master/3794-reverse-string-prefix) |
 ## Bit Manipulation
